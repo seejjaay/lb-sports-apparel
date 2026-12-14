@@ -2,7 +2,6 @@ import { useCallback, useEffect, useRef } from 'react'
 import { animate } from 'motion/react'
 
 import { EASE, prefersReducedMotion } from '../lib/motion'
-import Jersey from './Jersey'
 
 type Props = {
   /** Element that receives the --p custom property so surrounding copy can react to the slider. */
@@ -91,10 +90,10 @@ export default function BeforeAfterSlider({ scopeRef }: Props) {
       onPointerCancel={() => (dragging.current = false)}
     >
       <div className="compare__layer compare__layer--blank">
-        <Jersey variant="blank" className="compare__jersey" />
+        <img className="compare__jersey" src="/photos/tank-blank.webp" alt="" width={480} height={800} draggable={false} />
       </div>
       <div className="compare__layer compare__layer--designed">
-        <Jersey variant="designed" className="compare__jersey" />
+        <img className="compare__jersey" src="/photos/tank-designed.webp" alt="" width={480} height={800} draggable={false} />
       </div>
 
       <span className="compare__tag compare__tag--l">Blank</span>
