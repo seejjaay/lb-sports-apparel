@@ -321,8 +321,7 @@
   color: var(--paper);
   overflow: hidden;
 }
-.tile img,
-.tile__art {
+.tile img {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -333,7 +332,6 @@
 }
 .tile img { padding: 0; }
 .tile:hover img,
-.tile:hover .tile__art { transform: scale(1.06); }
 .tile::after {
   content: '';
   position: absolute;

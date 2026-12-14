@@ -4,7 +4,6 @@ import { motion, useScroll, useTransform } from 'motion/react'
 import AboutUs from '../components/AboutUs'
 import Button from '../components/Button'
 import Carousel from '../components/Carousel'
-import Garment from '../components/Garment'
 import HeroSlides from '../components/HeroSlides'
 import Outfitters from '../components/Outfitters'
 import Philosophy from '../components/Philosophy'
@@ -149,8 +148,8 @@ export default function Home() {
             </Button>
           </Reveal>
         </div>
-        <div className="band__art" aria-hidden="true">
-          <Garment kind="set" tone="paper" />
+        <div className="band__art">
+          <img src="/photos/story.webp" alt="A basketball team in matching shirts lifting a championship trophy together on the court." loading="lazy" decoding="async" />
         </div>
       </section>
     </>

@@ -1,5 +1,4 @@
 import Button from '../components/Button'
-import Garment from '../components/Garment'
 import ProcessList from '../components/ProcessList'
 import Reveal from '../components/Reveal'
 import SectionHeader from '../components/SectionHeader'
@@ -18,6 +17,22 @@ export default function About() {
             <p className="eyebrow">About us</p>
           </Reveal>
           <SplitHeading as="h1" lines={['Built for teams', 'who play in earnest.']} className="page-head__title" />
+        </div>
+      </section>
+
+      <section className="story-photo-wrap">
+        <div className="container">
+          <Reveal y={36}>
+            <figure className="story-photo">
+              <img
+                src="/photos/story.webp"
+                alt="A basketball team in matching shirts lifting a championship trophy together on the court."
+                width={1600}
+                height={912}
+                decoding="async"
+              />
+            </figure>
+          </Reveal>
         </div>
       </section>
 
@@ -41,18 +56,10 @@ export default function About() {
 
           <ul className="gallery" aria-label="Gallery">
             {gallery.map((g, i) => (
-              <li key={`${g.label}-${i}`}>
+              <li key={g.src}>
                 <Reveal delay={(i % 2) * 0.1} y={36}>
                   <figure className="gallery__item">
-                    {g.image ? (
-                      <img src={g.image} alt={g.label} loading="lazy" />
-                    ) : (
-                      <>
-                        <Garment kind={g.kind} tone={g.tone} />
-                        <span className="visually-hidden">{g.label}</span>
-                      </>
-                    )}
-                    <figcaption aria-hidden="true">{g.label}</figcaption>
+                    <img src={g.src} alt={g.alt} loading="lazy" decoding="async" />
                   </figure>
                 </Reveal>
               </li>
