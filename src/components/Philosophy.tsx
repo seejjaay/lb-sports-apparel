@@ -40,9 +40,6 @@ export default function Philosophy() {
           <Points items={philosophy.left} side="l" />
           <div className="philo__stage">
             <BeforeAfterSlider scopeRef={scope} />
-            <p className="philo__hint">
-              <span aria-hidden="true">←</span> Drag the line to compare <span aria-hidden="true">→</span>
-            </p>
           </div>
           <Points items={philosophy.right} side="r" />
         </div>

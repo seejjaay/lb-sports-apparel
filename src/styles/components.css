@@ -308,21 +308,6 @@
 .card__cta-icon { width: 20px; height: 9px; }
 .card:hover .card__cta,
 .card:focus-within .card__cta { transform: none; }
-.card__body { display: grid; gap: 8px; }
-.card__body h3 { font-size: 1.3rem; }
-.card__body h3 a { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size 0.6s var(--ease); }
-.card__body h3 a:hover { background-size: 100% 1px; }
-.dots { display: flex; gap: 12px; margin-top: 4px; }
-.dot {
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
-  border: 1px solid var(--grey-500);
-  transition: outline-color 0.3s var(--ease);
-  outline: 1px solid transparent;
-  outline-offset: 3px;
-}
-.dot[aria-pressed='true'] { outline-color: var(--ink); }
 @media (hover: none) {
   .card__cta { transform: none; position: static; margin: 0; }
 }
@@ -507,14 +492,6 @@
   align-items: center;
 }
 .philo__stage { display: grid; gap: 22px; }
-.philo__hint {
-  text-align: center;
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--grey-600);
-}
 .philo__points { display: grid; gap: clamp(40px, 6vw, 80px); }
 .philo__points li > div { display: grid; gap: 12px; }
 .philo__points--l li > div { justify-items: end; }

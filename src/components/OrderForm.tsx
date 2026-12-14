@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { useSearchParams } from 'react-router-dom'
 
-import { products } from '../data/products'
+import { categories } from '../data/categories'
+import { alsoOffer } from '../data/content'
 import { orderSizes } from '../data/sizes'
 import { site } from '../data/site'
 import Button from './Button'
@@ -15,7 +16,7 @@ export default function OrderForm() {
   const [status, setStatus] = useState<Status>('idle')
   const [error, setError] = useState('')
   const done = useRef<HTMLDivElement>(null)
-  const defaultItem = products.find((p) => p.slug === params.get('item'))?.name ?? ''
+  const defaultItem = categories.find((c) => c.slug === params.get('item'))?.orderItem ?? ''
 
   useEffect(() => {
     if (status === 'success') done.current?.focus()
@@ -96,9 +97,9 @@ export default function OrderForm() {
             <option value="" disabled>
               Choose a piece
             </option>
-            {products.map((p) => (
-              <option key={p.slug} value={p.name}>
-                {p.name}
+            {alsoOffer.map((item) => (
+              <option key={item} value={item}>
+                {item}
               </option>
             ))}
             <option value="Something else">Something else</option>

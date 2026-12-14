@@ -3,15 +3,16 @@ import type { CategorySlug, GarmentKind } from './types'
 export type Category = {
   slug: CategorySlug
   name: string
-  blurb: string
   kind: GarmentKind
-  /** Swap in a real photo path (e.g. '/photos/jerseys.jpg') once you have one. */
-  image?: string
+  /** The matching option in the order form's item list. */
+  orderItem: string
+  /** Square photo shown on the category tile. */
+  image: string
 }
 
 export const categories: Category[] = [
-  { slug: 'jerseys', name: 'Jerseys', kind: 'jersey', blurb: 'Sublimated singlets, cut for movement.' },
-  { slug: 'shorts', name: 'Shorts', kind: 'shorts', blurb: 'Light, roomy and built to match.' },
-  { slug: 'sets', name: 'Team Sets', kind: 'set', blurb: 'Jersey and shorts, made as a pair.' },
-  { slug: 'warmups', name: 'Warm-ups', kind: 'tee', blurb: 'Shooting shirts and tees for before the game.' },
+  { slug: 'basketball', name: 'Basketball', kind: 'jersey', orderItem: 'Basketball uniform', image: '/photos/collection-01.webp' },
+  { slug: 'tshirts', name: 'T-shirts', kind: 'tee', orderItem: 'T-shirt', image: '/photos/collection-02.webp' },
+  { slug: 'polos', name: 'Polo shirts', kind: 'tee', orderItem: 'Polo shirt', image: '/photos/collection-03.webp' },
+  { slug: 'hoodies', name: 'Hoodies', kind: 'set', orderItem: 'Hoodie and jacket', image: '/photos/collection-06.webp' },
 ]

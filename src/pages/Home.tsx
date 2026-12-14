@@ -122,7 +122,7 @@ export default function Home() {
             linkLabel="View all"
           />
           <Carousel label="Featured pieces">
-            {products.map((p) => (
+            {products.filter((p) => p.featured).map((p) => (
               <ProductCard key={p.slug} product={p} />
             ))}
           </Carousel>
