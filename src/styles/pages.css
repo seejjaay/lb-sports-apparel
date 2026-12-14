@@ -166,6 +166,15 @@
 @media (max-width: 560px) { .offers--stack { grid-template-columns: 1fr; } }
 
 .offer-detail { display: grid; grid-template-columns: 1.7fr 1fr; gap: clamp(40px, 7vw, 112px); align-items: start; }
+.terms { display: flex; flex-wrap: wrap; gap: 12px 12px; margin-bottom: clamp(40px, 5vw, 64px); }
+.terms li {
+  padding: 10px 18px;
+  border: 1px solid var(--ink);
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
 .addons { padding: 36px; background: var(--ink); color: var(--paper); }
 .addons h3 { font-size: 1.5rem; margin-bottom: 20px; }
 .addons li { padding: 14px 0; border-top: 1px solid #2a2a29; color: var(--grey-200); }

@@ -30,32 +30,38 @@ export const philosophy = {
 export const offers = [
   {
     n: '01',
-    title: 'Full-custom sublimation',
-    text: 'Your layout, edge to edge. Colour is dyed into the fabric, so it will not crack, peel or fade.',
+    title: 'Full sublimation',
+    text: 'Printed edge to edge with EPSON SureColor, so the colour is part of the fabric.',
   },
   {
     n: '02',
-    title: 'Team sets',
-    text: 'Matching jerseys and shorts, sized and numbered for the whole roster.',
+    title: 'Free customized layout',
+    text: 'Send your idea and we lay it out for you at no extra cost.',
   },
   {
     n: '03',
-    title: 'Names, numbers & crests',
-    text: 'Player names, numbers and logos placed exactly where your design calls for them.',
+    title: 'High-quality fabric',
+    text: 'Tailored to perfection, for a fit and finish you can feel.',
   },
   {
     n: '04',
-    title: 'Performance fabric',
-    text: 'Light, breathable and quick-drying — made for long games and longer seasons.',
+    title: 'Reliable service',
+    text: 'Fast, dependable customer service from first message to delivery.',
   },
 ]
 
-export const addOns = [
-  'Player names & numbers',
-  'Team logo or crest',
-  'Matching shorts',
-  'Warm-up shirts',
-  'Shooting shirts',
+/** Order terms — shown beside the offers on the Order page and used for the FAQ. */
+export const terms = ['12 pcs minimum order', 'Free customized layout', 'Free delivery within Metro Manila']
+
+/** Other full-sublimation apparel LB makes. */
+export const alsoOffer = [
+  'T-shirt',
+  'Polo shirt',
+  'Long sleeves',
+  'Basketball uniform',
+  'Volleyball uniform',
+  'Hoodie and jacket',
+  'Jogging pants',
 ]
 
 export const process = [
@@ -77,7 +83,7 @@ export const faq = [
   },
   {
     q: 'Is there a minimum order?',
-    a: 'It depends on the item and the design. Tell us your roster size and we will confirm what works.',
+    a: 'Yes, the minimum is 12 pieces. Customized layout is free, and so is delivery within Metro Manila.',
   },
   {
     q: 'How long does production take?',

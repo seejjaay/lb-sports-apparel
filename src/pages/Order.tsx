@@ -5,7 +5,7 @@ import SectionHeader from '../components/SectionHeader'
 import SizeChart from '../components/SizeChart'
 import SplitHeading from '../components/SplitHeading'
 import Button from '../components/Button'
-import { addOns, offers } from '../data/content'
+import { alsoOffer, offers, terms } from '../data/content'
 import { site } from '../data/site'
 import { usePageTitle } from '../lib/usePageTitle'
 
@@ -25,7 +25,12 @@ export default function Order() {
 
       <section className="section" style={{ paddingTop: 0 }}>
         <div className="container">
-          <SectionHeader eyebrow="What we offer" lines={['Made entirely', 'to your design.']} />
+          <SectionHeader eyebrow="What we offer" lines={['Quality is', 'our priority.']} />
+          <ul className="terms">
+            {terms.map((t) => (
+              <li key={t}>{t}</li>
+            ))}
+          </ul>
           <div className="offer-detail">
             <ul className="offers offers--stack">
               {offers.map((o, i) => (
@@ -39,9 +44,9 @@ export default function Order() {
               ))}
             </ul>
             <Reveal className="addons">
-              <h3>Add-ons</h3>
+              <h3>We also make</h3>
               <ul>
-                {addOns.map((a) => (
+                {alsoOffer.map((a) => (
                   <li key={a}>{a}</li>
                 ))}
               </ul>

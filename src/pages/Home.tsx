@@ -18,18 +18,18 @@ import { usePageTitle } from '../lib/usePageTitle'
 
 const features = [
   {
-    title: 'Custom designs',
-    text: 'Your layout, your colours',
+    title: 'Free custom layout',
+    text: 'Your design, laid out for you',
     icon: <path d="M12 4a2 2 0 1 1 2 2c-1 .6-2 1.2-2 2.4V10M3 19l9-7 9 7z" />,
   },
   {
-    title: 'Performance fabric',
-    text: 'Light, breathable, durable',
+    title: 'Full sublimation',
+    text: 'Printed with EPSON SureColor',
     icon: <path d="M4 14c3-4 5 4 8 0s5 4 8 0M4 8c3-4 5 4 8 0s5 4 8 0" />,
   },
   {
-    title: 'Team ready',
-    text: 'Names, numbers & crests',
+    title: 'Free delivery',
+    text: 'Within Metro Manila',
     icon: <path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z" />,
   },
 ]
