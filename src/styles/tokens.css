@@ -1,0 +1,20 @@
+:root {
+  /* Monochrome only. Hierarchy comes from type, space and contrast — never colour. */
+  --ink: #0b0b0b;
+  --paper: #fafaf8;
+  --grey-50: #f1f0ec;
+  --grey-200: #d9d7d1;
+  --grey-500: #8a877f; /* decorative only: fails contrast for small text */
+  --grey-600: #6b6862; /* smallest readable secondary text on paper */
+  --grey-700: #3a3936;
+
+  --font-display: 'Bitter', Georgia, 'Times New Roman', serif;
+  --font-body: 'Raleway', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --gutter: clamp(20px, 4vw, 56px);
+  --maxw: 1280px;
+  --section: clamp(88px, 12vw, 168px);
+  --nav-h: 72px;
+}
